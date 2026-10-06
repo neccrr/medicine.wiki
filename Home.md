@@ -28,6 +28,9 @@ are written in [`content/help/`](https://github.com/neccrr/medicine/tree/major/c
   testing and operations.
 - [MongoDB Atlas cluster](MongoDB-Atlas-cluster): the cluster's tier, region, replica set
   and network access, its limits, and how to scale it.
+- [3D anatomy atlas](3D-anatomy-atlas): the `/atlas` page's models, where they
+  come from and their licence, the viewer, and how to rebuild them from
+  Z-Anatomy.
 - [API reference](API-reference): every `/api` route with its requests and
   responses.
 - [How the numbers are worked out](How-the-numbers-are-worked-out): every formula and
@@ -60,6 +63,7 @@ The same pages as **Help** in the app ([/docs](https://medicine.necr.help/docs))
 
 - [Ebooks and summaries](Help-Ebooks-and-summaries): Reading chapters and summaries, marking chapters done, text size and the accessible font, and printing.
 - [Modules and the Class Drive](Help-Modules-and-the-Class-Drive): Lecture and practicum PDFs, and the class's live Google Drive: slides, recordings, tutorials and exam files.
+- [3D anatomy](Help-3D-anatomy): The 3D body: turning it, switching body systems, naming any structure, landmarks and where each muscle attaches.
 - [Knowledge map](Help-Knowledge-map): One map of every concept in the course: what links to what, where to read about it, and how well you know it.
 
 ### Plan and track
