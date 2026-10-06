@@ -1,0 +1,1 @@
+Generated from [docs/](https://github.com/neccrr/medicine/tree/major/docs) and [content/help/](https://github.com/neccrr/medicine/tree/major/content/help) on every push. Edit the files in the repo: changes made here are overwritten.
