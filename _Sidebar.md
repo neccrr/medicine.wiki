@@ -7,6 +7,7 @@
 - [Development](Development)
 - [Storage and sync](Storage-and-sync)
 - [Database](Database)
+- [MongoDB Atlas cluster](MongoDB-Atlas-cluster)
 - [API reference](API-reference)
 - [How the numbers are worked out](How-the-numbers-are-worked-out)
 - [Deploying](Deploying)

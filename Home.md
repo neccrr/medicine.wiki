@@ -26,6 +26,8 @@ are written in [`content/help/`](https://github.com/neccrr/medicine/tree/major/c
 - [Database](Database): the MongoDB connection, every collection's
   documents and indexes, what each request reads and writes, sizes, privacy,
   testing and operations.
+- [MongoDB Atlas cluster](MongoDB-Atlas-cluster): the cluster's tier, region, replica set
+  and network access, its limits, and how to scale it.
 - [API reference](API-reference): every `/api` route with its requests and
   responses.
 - [How the numbers are worked out](How-the-numbers-are-worked-out): every formula and
