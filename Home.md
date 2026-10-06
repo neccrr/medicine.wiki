@@ -23,6 +23,9 @@ are written in [`content/help/`](https://github.com/neccrr/medicine/tree/major/c
   conventions, and recipes for common changes.
 - [Storage and sync](Storage-and-sync): the `localStorage` key registry,
   merge rules, the sync round and the database.
+- [Database](Database): the MongoDB connection, every collection's
+  documents and indexes, what each request reads and writes, sizes, privacy,
+  testing and operations.
 - [API reference](API-reference): every `/api` route with its requests and
   responses.
 - [How the numbers are worked out](How-the-numbers-are-worked-out): every formula and

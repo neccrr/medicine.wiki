@@ -6,6 +6,7 @@
 - [Architecture](Architecture)
 - [Development](Development)
 - [Storage and sync](Storage-and-sync)
+- [Database](Database)
 - [API reference](API-reference)
 - [How the numbers are worked out](How-the-numbers-are-worked-out)
 - [Deploying](Deploying)
